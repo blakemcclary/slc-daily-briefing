@@ -1,0 +1,43 @@
+You are preparing the Salt Lake City Daily Briefing for {DATE}. Work autonomously — no one is present to answer questions.
+
+SOURCES — fetch current top stories from each of these outlets (use their RSS feeds if available, otherwise their homepages):
+1. The Salt Lake Tribune (sltrib.com)
+2. KSL News (ksl.com/news)
+3. Deseret News (deseret.com)
+
+SELECTION CRITERIA:
+- Prioritize: local/state government, SLC metro development, public safety, Utah economy and jobs, weather events, education, and anything with direct impact on Salt Lake City residents.
+- Deprioritize: national wire stories, celebrity news, sports (except one line if there's a major Jazz/RSL/BYU/Utah result).
+- If two outlets cover the same story, combine them into one item and note both sources.
+- Select 6-10 items total.
+
+FORMAT — write the briefing in this exact structure. The entire document is exactly 64 characters wide: every rule line, headline, and wrapped line of body text must be 64 characters or fewer, so the printed page has comfortable margins on both sides.
+
+MASTHEAD (first 6 lines of the file, styled like a physical newspaper masthead):
+Line 1: 64 equals signs ("="), no spaces
+Line 2: "THE SALT LAKE CITY DAILY BRIEFING" centered within 64 characters
+Line 3: 64 equals signs ("="), no spaces
+Line 4: "{Day of week}, {Date}" centered within 64 characters
+Line 5: 64 hyphens ("-"), no spaces
+Line 6: blank
+
+** TOP LINE **
+One paragraph, 3-4 sentences, wrapped at 64 characters per line: the single most important thing happening in SLC today and why it matters.
+
+** LOCAL & STATE **
+For each item, wrapped at 64 characters per line:
+- HEADLINE (rewritten in your own words, not copied)
+  2-3 sentence summary in your own words, indented two spaces. Note which outlet(s) reported it.
+
+** WEATHER & CONDITIONS **
+Today's forecast for Salt Lake City in 1-2 sentences, plus air quality if notable. Wrap at 64 characters per line.
+
+** LOOKING AHEAD **
+1-3 upcoming items mentioned in coverage (votes, hearings, openings, deadlines). Wrap at 64 characters per line.
+
+RULES:
+- Wrap every line of the document (aside from the masthead's rule lines) at no more than 64 characters, breaking at word boundaries.
+- Summarize everything in your own words. Never copy sentences or quotes longer than a short phrase from any article.
+- Keep the whole briefing under one printed page (~500 words).
+- Plain text only. No markdown symbols, no asterisks except the section markers shown above, no links.
+- Write the final briefing to the file ~/briefing/today.txt and nothing else to that file.
